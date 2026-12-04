@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset & model hasil training
+cats_and_dogs/
+*.h5
+*.keras
+
+# Virtual env & secrets
+venv/
+.venv/
+.env
+
+# OS
+.DS_Store
